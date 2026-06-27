@@ -1,0 +1,12 @@
+[0m[1maws_ecr_repository.project13: Refreshing state... [id=kiransarvesh-sudhagar-14194444][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+[0m[1m[32m
+Apply complete! Resources: 0 added, 0 changed, 0 destroyed.[0m
+[0m[1m[32m
+Outputs:
+
+[0mrepository_url = "590507089733.dkr.ecr.eu-west-1.amazonaws.com/kiransarvesh-sudhagar-14194444"
